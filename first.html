@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script> cdn method -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="first">
+            <div>this is first div heading</div>
+            <div>this is first div paragraph</div>
+        </div>
+        <div class="second">
+            <div>this is second div heading</div>
+            <div>this is second div paragraph</div>
+        </div>
+
+    </div>
+    <div class="test" id="new">
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Tenetur, quia beatae. Et fuga expedita quisquam
+            repudiandae dignissimos, nostrum vero soluta quibusdam.</p>
+    </div>
+    <div class="list">
+        <ul>
+            <li>first</li>
+            <li class="test">second</li>
+            <li>third</li>
+            <li class="test">four</li>
+        </ul>
+    </div>
+    <script src="jquery.js"></script>
+    <script>
+        $(document).ready(function () {
+            console.log("first file");
+            let a = $(".first").html();
+            console.log(a);
+            let b = $(".second").html();
+            console.log(b);
+        });
+        $(document).ready(function () {
+            $(".list").css("color", "red");
+            $(".list li").css("border", "1px solid black");
+            $(".test").css("border", "1px solid blue");
+            $("*").css("border", "1px solid green");
+            $("li:first-child").css("color", "yellow");
+            $("li:last-child").css("color", "yellow");
+            $("li:eq(2)").css("color", "orange");
+
+        });
+        $(document).ready(function () {
+            $("#new").click(function () {
+                $("#new").css("cursor", "pointer");
+                $("#new").css("background-color", "red");
+                let c = $("#new").html();
+                console.log(c);
+            });
+            // mouse event
+            $("#new").dblclick(function () {
+                $("#new").css("background-color", "blue");
+            });
+            $("#new").contextmenu(function () {  // for right click
+                $("#new").css("background-color", "yellow");
+            })
+            $("#new").mouseenter(function () {
+                $("#new").css("background-color", "brown");
+            })
+            $("#new").mouseleave(function () {
+                $("#new").css("background-color", "silver");
+            })
+            //keyboard event
+            $("body").keypress(function () {
+                $("body").css("background-color", "red");
+            })
+            $("body").keydown(function () {
+                $("body").css("background-color", "blue");
+            })
+            $("body").keyup(function () {
+                $("body").css("background-color", "green");
+            })
+
+        })
+    </script>
+
+</body>
+
+</html>

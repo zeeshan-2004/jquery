@@ -1,0 +1,128 @@
+ .first {
+     background-color: red;
+     height: 200px;
+     width: 200px;
+     display: flex;
+     flex-direction: column;
+     gap: 20px;
+
+ }
+
+ .second {
+     background-color: green;
+     height: 200px;
+     width: 200px;
+     display: flex;
+     flex-direction: column;
+     gap: 20px;
+ }
+
+ .container {
+     display: flex;
+     justify-content: space-around;
+     align-items: center;
+     width: 50vw;
+ }
+
+ #new {
+     height: 150px;
+     width: 350px;
+     padding: 20px;
+     border: 1px solid black;
+ }
+
+ body {
+     font-family: Arial, Helvetica, sans-serif;
+     padding: 20px;
+ }
+
+ h1 {
+     font-size: 32px;
+     font-weight: bold;
+     margin-bottom: 20px;
+     color: #000;
+ }
+
+ .form-row {
+     margin-bottom: 15px;
+     display: flex;
+     align-items: center;
+ }
+
+ label {
+     margin-right: 10px;
+     font-size: 18px;
+     color: #000;
+ }
+
+ input[type="text"] {
+     padding: 3px;
+     border: 1px solid #ccc;
+     width: 200px;
+     /* You can adjust this width */
+ }
+
+ select {
+     padding: 3px;
+     border: 1px solid #ccc;
+     width: 150px;
+ }
+
+ button {
+     margin-top: 10px;
+     padding: 3px 10px;
+     background-color: #f0f0f0;
+     /* Standard default button gray */
+     border: 1px solid #7a7a7a;
+     border-radius: 2px;
+     cursor: pointer;
+     font-size: 14px;
+ }
+
+ button:hover {
+     background-color: #e0e0e0;
+ }
+
+ .main-con {
+     display: flex;
+     width: 100%;
+     gap: 1rem;
+ }
+
+ .box {
+     width: 30%;
+     height: 200px;
+     border: 1px solid black;
+     padding: 10px;
+     overflow: scroll;
+ }
+
+ .box2 {
+     width: 30%;
+     height: 200px;
+     border: 1px solid black;
+     padding: 10px;
+     overflow: scroll;
+ }
+
+ .des {
+     width: 90vw;
+ }
+
+ .red {
+     color: red;
+ }
+
+ .back {
+     color: orange;
+
+ }
+
+ .front {
+     border: 1px solid red;
+     padding: 5px;
+ }
+
+ .rear {
+     background-color: orange;
+ }

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Events</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Form Events</h1>
+
+        <form class="sform">
+            <div class="form-row">
+                <label for="sname">Name</label>
+                <input type="text" id="sname" name="sname">
+            </div>
+
+            <div class="form-row">
+                <label for="sclass">Class</label>
+                <input type="text" id="sclass" name="sclass">
+            </div>
+
+            <div class="form-row">
+                <label for="scountry">Country</label>
+                <select id="scountry" name="scountry">
+                    <option value="India">India</option>
+                    <option value="USA">USA</option>
+                    <option value="UK">UK</option>
+                </select>
+            </div>
+
+            <button type="submit">Submit</button>
+            <div class="buttom" style="margin:30px;height:50px;width:60px;border:1px solid black"></div>
+    </div>
+    </form>
+
+    <script src="jquery.js"></script>
+    <script>
+        // form event
+        $(document).ready(function () {
+            $("#sname,#sclass,#scountry").focus(function () {  // when feild get focued
+                $(this).css("background-color", "green")
+            })
+            $("#sname,#sclass,#scountry").blur(function () { // when foucus lose or leave field
+                $(this).css("background-color", "white")
+            })
+            $("#scountry").change(function () { // for changes options for select ,radio or checkboxes
+                $(this).css("background-color", "blue");
+                let d = $(this).val();
+                $(".buttom").html(d);
+            });
+            $("#sclass,#sname").select(function () { // for select text in input field
+                $(this).css("background-color", "yellow");
+            });
+            $(".sform").submit(function () { // when submit button
+                // alert("form has been submitted");
+            });
+            $(".sform").submit(function () { // get val method
+                var f = $("#sname").val();
+                var e = $("#sclass").val();
+                var h = $("#scountry").val();
+                alert("heloo " + f + " class is " + e + " country is:" + h);
+            });
+            $("#sname").val("enter your name");// set method
+            $("#sclass").val("enter your class");
+
+        });
+    </script>
+</body>
+
+</html>
